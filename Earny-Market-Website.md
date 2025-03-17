@@ -1,1 +1,1 @@
-Visit earnymarket.myspotify.com
+Visit www.earnymarket.myspotify.com
