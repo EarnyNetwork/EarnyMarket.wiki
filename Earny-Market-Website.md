@@ -1,1 +1,1 @@
-Visit www.earnymarket.myspotify.com
+Visit https://earnymarket.myspotify.com https://km2qcd-k6.myshopify.com/
