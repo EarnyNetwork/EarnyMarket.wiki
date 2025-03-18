@@ -1,4 +1,4 @@
-Currency System: Vearnys
+Currency System: **Vearnys**
 
 ---
 
